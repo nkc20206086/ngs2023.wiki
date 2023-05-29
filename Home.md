@@ -1,1 +1,1 @@
-Welcome to the ngs2023 wiki!
+リファレンス目次
