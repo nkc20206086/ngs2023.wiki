@@ -1,1 +1,2 @@
 * [サウンド実装方法](https://github.com/nkc20206086/ngs2023/wiki/%E3%82%B5%E3%82%A6%E3%83%B3%E3%83%89%E5%AE%9F%E8%A3%85%E6%96%B9%E6%B3%95)
+* [AxisCameraの設定方法](https://github.com/nkc20206086/ngs2023/wiki/AxisCamera%E3%81%AE%E8%A8%AD%E5%AE%9A%E6%96%B9%E6%B3%95)
