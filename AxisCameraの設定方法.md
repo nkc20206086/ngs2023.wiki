@@ -8,11 +8,11 @@ XYZの軸のUIを左上に出すヤツ
 
 
 ## UIの位置を調節したい
-MainCamera > AxisCamera > Axis <br>
+Camera > MainCamera > AxisCamera > Axis <br>
 のGameObjectのPositionを調節する
 
 ## UIの大きさを調節したい
-MainCamera > AxisCamera > Axis <br>
+Camera > MainCamera > AxisCamera > Axis <br>
 のGameObjectのScaleを調節する
 
 ## スクリプト説明
